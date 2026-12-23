@@ -1,7 +1,7 @@
 # Experiment 12 - MySQL Procedures, Cursors, and GitHub Task
 
-**Student:** Jessica Emmanuella Akushika Allotey  
-**Student Number:** 202453083008  
+Jessica Emmanuella Akushika Allotey  
+ 
 
 ## Overview
 This repository contains the test files for Experiment 12, completed in MySQL Workbench using the `library_lab` database (`books` table, 8 records, 28 total copies).
